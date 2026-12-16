@@ -4,7 +4,7 @@
 
 ## Visit site
 
-👉&nbsp;<a href="https://tarik2454.github.io/website-Oksana-Openko-sexologist/" target="_blank">Click here</a>
+👉&nbsp;<a href="https://website-oksana-openko-sexologist.vercel.app/" target="_blank">Click here</a>
 
 ## Table of content
 
