@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const BASE_URL = 'https://goit-all-hw-react-server.vercel.app';
+const BASE_URL = 'https://backend-oksana-openko-sexologist.vercel.app';
 
 export async function addContact(formData) {
   const options = {
