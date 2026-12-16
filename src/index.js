@@ -6,7 +6,7 @@ import { BrowserRouter } from 'react-router-dom';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter basename="/website-Oksana-Openko-sexologist">
+    <BrowserRouter basename={process.env.PUBLIC_URL || "/"}>
       <App />
     </BrowserRouter>
   </React.StrictMode>
